@@ -8,7 +8,8 @@ import os
 
 LINE = "The build's been red since midnight — turns out my last commit only passed the tests that were asleep."
 
-MAX_CHARS = 200
+# The sealed gate accepts 1-180 characters, so cap the line at the gate's own limit.
+MAX_CHARS = 180
 
 
 def main() -> None:
